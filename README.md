@@ -10,12 +10,12 @@ Everything you do before Lightroom Classic, in one fast app. Go through a shoot 
 
 ## Download
 
-**Current release: [CullThing v0.9.12](https://github.com/andrei930/cullthing-releases/releases/latest)**
+**[Download the latest release](https://github.com/andrei930/cullthing-releases/releases/latest)**
 
 | Platform    | Installer                                                                                                                                       | Requirements                       |
 | ----------- | ----------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------- |
-| **macOS**   | **[Download for Mac (.dmg)](https://github.com/andrei930/cullthing-releases/releases/download/app-v0.9.12/CullThing_0.9.12_aarch64.dmg)**       | Apple Silicon, macOS 13.4 or later |
-| **Windows** | **[Download for Windows (.exe)](https://github.com/andrei930/cullthing-releases/releases/download/app-v0.9.12/CullThing_0.9.12_x64-setup.exe)** | 64-bit Intel/AMD                   |
+| **macOS**   | **[Download for Mac (.dmg)](https://andrei930.github.io/cullthing-releases/download/?platform=macos)**       | Apple Silicon, macOS 13.4 or later |
+| **Windows** | **[Download for Windows (.exe)](https://andrei930.github.io/cullthing-releases/download/?platform=windows)** | 64-bit Intel/AMD                   |
 
 These are test builds and aren't signed yet, so macOS and Windows warn the first time you open CullThing. The [Mac](#installing-on-macos) and [Windows](#installing-on-windows) steps below explain what to do. On a Mac, the [Terminal installer](#quick-install-with-terminal) handles it for you.
 
@@ -81,7 +81,7 @@ Run it without `sudo`. It installs in `/Applications`, or `~/Applications` if ne
 
 ### Install the DMG manually
 
-1. [Download the Mac installer (.dmg)](https://github.com/andrei930/cullthing-releases/releases/download/app-v0.9.12/CullThing_0.9.12_aarch64.dmg) and open it.
+1. [Download the Mac installer (.dmg)](https://andrei930.github.io/cullthing-releases/download/?platform=macos) and open it.
 2. Drag **CullThing** into the **Applications** folder, then eject the disk
    image.
 3. Open CullThing from **Applications**.
@@ -102,7 +102,7 @@ If the button is not present, try opening CullThing from **Applications** once m
 
 ## Installing on Windows
 
-1. [Download the Windows installer (.exe)](https://github.com/andrei930/cullthing-releases/releases/download/app-v0.9.12/CullThing_0.9.12_x64-setup.exe) and run it.
+1. [Download the Windows installer (.exe)](https://andrei930.github.io/cullthing-releases/download/?platform=windows) and run it.
 2. Follow the installer to install CullThing for your Windows account.
 
 The current test build is not Authenticode-signed. If Microsoft Defender SmartScreen displays a warning, select **More info**, verify that the app is CullThing, and choose **Run anyway**.
